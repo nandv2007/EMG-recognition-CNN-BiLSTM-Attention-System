@@ -1,0 +1,7 @@
+{
+  "svm_acc": 12.3,
+  "rf_acc": 15.2,
+  "cnn_acc": 20.6,
+  "lstm_acc": 21.6,
+  "cnn_lstm_acc": 62.5
+}

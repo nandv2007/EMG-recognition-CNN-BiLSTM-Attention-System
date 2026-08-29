@@ -1,0 +1,5 @@
+{
+  "no_attention": 21.6,
+  "uni_lstm": 22.1,
+  "full_model": 62.5
+}

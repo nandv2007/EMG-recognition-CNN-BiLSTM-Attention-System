@@ -1,0 +1,19 @@
+{
+  "best_val_acc_baseline": 100.0,
+  "best_test_acc_baseline": 100.0,
+  "best_val_acc_proposed": 100.0,
+  "best_test_acc_proposed": 100.0,
+  "f1_proposed": 100.0,
+  "precision_proposed": 100.0,
+  "recall_proposed": 100.0,
+  "classical": {
+    "SVM": 100.0,
+    "RandomForest": 100.0
+  },
+  "ablation": {
+    "W/O Depthwise Conv (Pure Transformer)": 100.0,
+    "W/O Self-Attention (Conv Only)": 100.0,
+    "W/O Positional Encoding": 100.0,
+    "Full EMG-Conformer (Proposed)": 100.0
+  }
+}
